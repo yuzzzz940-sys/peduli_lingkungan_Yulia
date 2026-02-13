@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGuardian - Manifesto Lingkungan Yulia Anggraeni</title>
+    <style>
+        :root { 
+            --dark-green: #081c15; 
+            --med-green: #1b4332; 
+            --light-green: #b7e4c7; 
+            --gold: #d4a373;
+        }
+        body { 
+            font-family: 'Garamond', serif; 
+            margin: 0; 
+            background-color: #f8f9f4; 
+            color: #1a1a1a; 
+            line-height: 1.8; 
+        }
+        /* Header Section */
+        header { 
+            background: linear-gradient(rgba(8, 28, 21, 0.8), rgba(8, 28, 21, 0.8)), 
+                        url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover; 
+            background-position: center;
+            color: white; 
+            padding: 150px 20px; 
+            text-align: center; 
+        }
+        header h1 { font-size: 3.5rem; letter-spacing: 4px; margin-bottom: 10px; text-transform: uppercase; }
+        .author-hero { font-size: 1.5rem; color: var(--light-green); font-style: italic; border-top: 1px solid var(--light-green); display: inline-block; padding-top: 10px; }
+
+        /* Navigation */
+        nav { 
+            background: var(--dark-green); 
+            padding: 20px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        nav a { 
+            color: #fff; 
+            margin: 0 25px; 
+            text-decoration: none; 
+            font-family: 'Arial', sans-serif; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        nav a:hover { color: var(--gold); }
+
+        /* Content Section */
+        .main-container { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+        .abstract { 
+            background: white; 
+            padding: 50px; 
+            border-radius: 2px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+            border-left: 8px solid var(--med-green);
+            margin-bottom: 60px;
+        }
+        .abstract h2 { color: var(--med-green); font-size: 2.2rem; margin-top: 0; }
+        .abstract p { font-size: 1.2rem; text-align: justify; }
+
+        /* Article Cards */
+        .article-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+        }
+        .card { 
+            background: white; 
+            overflow: hidden; 
+            border: 1px solid #e0e0e0; 
+            transition: 0.4s;
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .card-img { height: 200px; background-color: var(--med-green); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold; }
+        .card-body { padding: 30px; flex-grow: 1; }
+        .card-body h3 { margin-top: 0; color: var(--med-green); }
+        .card-body p { font-size: 1rem; color: #555; margin-bottom: 20px; }
+        .btn { 
+            display: inline-block; 
+            padding: 10px 20px; 
+            background: var(--med-green); 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 0.8rem;
+            transition: 0.3s;
+        }
+        .btn:hover { background: var(--dark-green); }
+
+        /* Footer */
+        footer { 
+            background: var(--dark-green); 
+            color: white; 
+            text-align: center; 
+            padding: 60px 20px; 
+            margin-top: 100px; 
+        }
+        .footer-credit { font-size: 1.1rem; border-top: 1px solid #333; padding-top: 20px; display: inline-block; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Peduli Lingkungan Hidup</h1>
+        <div class="author-hero">Sebuah Analisis Komprehensif oleh Yulia Anggraeni</div>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="udara.html">Polusi Udara</a>
+        <a href="air.html">Polusi Air</a>
+        <a href="tanah.html">Polusi Tanah</a>
+    </nav>
+
+    <div class="main-container">
+        <section class="abstract">
+            <h2>Abstrak Penelitian</h2>
+            <p>
+                Laporan ini disusun oleh <strong>Yulia Anggraeni</strong> sebagai respons atas meningkatnya krisis ekologi di era kontemporer. Melalui integrasi data ilmiah dan observasi lingkungan, portal ini bertujuan untuk mengedukasi masyarakat mengenai mekanisme destruktif dari berbagai jenis pencemaran. Kita tidak lagi berada di ambang krisis; kita berada di tengah-tengahnya. Pemahaman yang mendalam mengenai langkah-langkah terjadinya polusi udara, air, dan tanah adalah kunci untuk merancang strategi mitigasi yang efektif bagi keberlangsungan generasi mendatang.
+            </p>
+            
+        </section>
+
+        <h2>Fokus Pembahasan</h2>
+        <div class="article-grid">
+            <div class="card">
+                <div class="card-img" style="background: #455a64;">ATMOSFER</div>
+                <div class="card-body">
+                    <h3>Pencemaran Udara</h3>
+                    <p>Eksaminasi mendalam mengenai emisi karbon, reaksi fotokimia di troposfer, dan dampaknya terhadap sistem respirasi manusia secara kronis.</p>
+                    <a href="udara.html" class="btn">BACA SELENGKAPNYA</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background: #005c97;">HIDROSFER</div>
+                <div class="card-body">
+                    <h3>Pencemaran Air</h3>
+                    <p>Analisis siklus hidrologi yang terkontaminasi, fenomena eutrofikasi, serta ancaman bioakumulasi logam berat pada rantai makanan.</p>
+                    <a href="air.html" class="btn">BACA SELENGKAPNYA</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background: #5d4037;">PEDOSFER</div>
+                <div class="card-body">
+                    <h3>Pencemaran Tanah</h3>
+                    <p>Mengkaji degradasi lapisan topsoil akibat limbah xenobiotik, infiltrasi lindi, dan hilangnya biodiversitas mikroba tanah.</p>
+                    <a href="tanah.html" class="btn">BACA SELENGKAPNYA</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-credit">
+            Karya Ilmiah Digital oleh <strong>Yulia Anggraeni</strong><br>
+            &copy; 2026 Hak Cipta Dilindungi Undang-Undang.
+        </div>
+        <p style="margin-top: 20px; color: #888;">Dibuat untuk tujuan edukasi dan kesadaran lingkungan global.</p>
+    </footer>
+
+</body>
+</html>
